@@ -8,14 +8,14 @@
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
+    margin: 150px;
+    padding: 70px;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
 
 body {
-    background: #f4f6ff;
+    background: blue#f4f6ff;
 }
 
 header {
@@ -131,7 +131,7 @@ footer {
 <body>
 
 <header>
-    <h1>ABC College</h1>
+    <h1>DR RVR NRI UNIVERSITY</h1>
     <p>College Event Management System</p>
 </header>
 
@@ -143,7 +143,7 @@ footer {
 </nav>
 
 <div class="hero" id="home">
-    <h1>Welcome to College Events 2026</h1>
+    <h1>Welcome to nri university  Events 2026</h1>
     <p>Explore, Participate and Celebrate Your Talent!</p>
     <a href="#events">
         <button>Explore Events</button>
@@ -216,33 +216,33 @@ footer {
 
 <section id="contact">
     <h2>Contact Us</h2>
-    <p>Email: events@abccollege.edu</p>
+    <p>Email: events@drrvrnriuniversity.edu</p>
     <p>Phone: 9876543210</p>
-    <p>Address: ABC College Campus</p>
+    <p>Address: nri university Campus</p>
 </section>
 
 <footer>
-    <p>© 2026 ABC College Event Management</p>
-    <p>Designed by CSE Students</p>
+    <p>© 2026 DR RVR NRI UNIVERSITY Event Management</p>
+    <p>Department by CSE Students</p>
 </footer>
 
 <script>
-function selectEvent(eventName) {
-    document.getElementById("event").value = eventName;
+function selectEvent(kala utsav fest) {
+    document.getElementById("kala ustav fest").value = kala ustav fest;
 
     document.getElementById("register").scrollIntoView({
         behavior: "smooth"
     });
 }
 
-function registerStudent(event) {
+function registerStudent(kala ustav fest) {
     event.preventDefault();
 
-    let name = document.getElementById("name").value;
-    let eventName = document.getElementById("event").value;
+    let name = document.getElementById("kala ustav").value;
+    let eventName = document.getElementById("kala ustav").value;
 
     alert("Thank you " + name +
-    "! Your registration for " + eventName +
+    "! Your registration for " + kala ustav fest +
     " is successful.");
 
     event.target.reset();
